@@ -1,0 +1,259 @@
+
+🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟
+AI BEDTIME STORY GENERATOR - TEST SUITE
+🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟
+
+[Test 1/8]
+
+================================================================================
+TEST: Classic Animal Story
+================================================================================
+Request: A story about a girl named Alice and her best friend Bob, a cat.
+
+
+🎨 Planning your story...
+📖 Story Plan: Friendship story for age 7
+   Characters: Alice, Bob the cat
+   Theme: Friendship and responsibility
+   Moral: It's important to take care of your friends and always look out for each other
+
+✍️  Writing your story...
+
+🔍 Evaluating story quality (iteration 1/3)...
+   Overall Score: 9.0/10
+   Strengths: The story beautifully captures the essence of friendship and responsibility, The characters of Alice and Bob are relatable and well-developed
+   ✅ Story meets quality standards!
+
+================================================================================
+RESULT:
+  Score: 9.0/10
+  Pass: True
+  Length: 427 words
+================================================================================
+
+⏸️  Pausing 2 seconds...
+
+[Test 2/8]
+
+================================================================================
+TEST: Overcoming Fear
+================================================================================
+Request: A brave dragon who's afraid of heights learns to fly.
+
+
+🎨 Planning your story...
+📖 Story Plan: Friendship story for age 6
+   Characters: Draco the Dragon, Ella the Eagle
+   Theme: Courage
+   Moral: Facing our fears can lead to amazing discoveries
+
+✍️  Writing your story...
+
+🔍 Evaluating story quality (iteration 1/3)...
+   Overall Score: 9.0/10
+   Strengths: Engaging characters Draco the Dragon and Ella the Eagle, Clear story structure with a beginning, middle, and end
+   ✅ Story meets quality standards!
+
+================================================================================
+RESULT:
+  Score: 9.0/10
+  Pass: True
+  Length: 522 words
+================================================================================
+
+⏸️  Pausing 2 seconds...
+
+[Test 3/8]
+
+================================================================================
+TEST: Friendship Theme
+================================================================================
+Request: A lonely robot learns to make friends at school.
+
+
+🎨 Planning your story...
+📖 Story Plan: Friendship story for age 7
+   Characters: Robbie the Robot, Samantha, Mr. Jenkins
+   Theme: Friendship
+   Moral: True friendship comes from understanding and accepting each other's differences.
+
+✍️  Writing your story...
+
+🔍 Evaluating story quality (iteration 1/3)...
+   Overall Score: 9.0/10
+   Strengths: Age-appropriate language and themes, Clear story structure with a positive arc
+   ✅ Story meets quality standards!
+
+================================================================================
+RESULT:
+  Score: 9.0/10
+  Pass: True
+  Length: 487 words
+================================================================================
+
+⏸️  Pausing 2 seconds...
+
+[Test 4/8]
+
+================================================================================
+TEST: Young Age Target
+================================================================================
+Request: A simple story for a 5-year-old about a sleepy bunny.
+
+
+🎨 Planning your story...
+📖 Story Plan: Daily life story for age 5
+   Characters: Benny the Bunny
+   Theme: Rest and self-care
+   Moral: It's important to listen to your body when it needs rest
+
+✍️  Writing your story...
+
+🔍 Evaluating story quality (iteration 1/3)...
+   Overall Score: 10.0/10
+   Strengths: The story is perfectly tailored for a 5-year-old audience with a simple and relatable plot featuring Benny the Bunny., The theme of rest and self-care is beautifully woven throughout the story, offering a gentle and reassuring tone.
+   ✅ Story meets quality standards!
+
+================================================================================
+RESULT:
+  Score: 10.0/10
+  Pass: True
+  Length: 442 words
+================================================================================
+
+⏸️  Pausing 2 seconds...
+
+[Test 5/8]
+
+================================================================================
+TEST: Older Age Target
+================================================================================
+Request: An adventure for a 9-year-old about exploring space.
+
+
+🎨 Planning your story...
+📖 Story Plan: Adventure story for age 9
+   Characters: Alex, Captain Nova, Robot Rover
+   Theme: Exploration and teamwork
+   Moral: Working together can help us overcome challenges and discover amazing things
+
+✍️  Writing your story...
+
+🔍 Evaluating story quality (iteration 1/3)...
+   Overall Score: 10.0/10
+   Strengths: Engaging storyline that matches the user's request perfectly, Well-developed characters that are relatable and inspiring
+   ✅ Story meets quality standards!
+
+================================================================================
+RESULT:
+  Score: 10.0/10
+  Pass: True
+  Length: 471 words
+================================================================================
+
+⏸️  Pausing 2 seconds...
+
+[Test 6/8]
+
+================================================================================
+TEST: Problem Solving
+================================================================================
+Request: A clever fox solves a mystery in the enchanted forest.
+
+
+🎨 Planning your story...
+📖 Story Plan: Mystery story for age 7
+   Characters: Felix the Fox, Oscar the Owl, Lila the Rabbit
+   Theme: Friendship and problem-solving
+   Moral: Working together and using our wits can help us solve problems
+
+✍️  Writing your story...
+
+🔍 Evaluating story quality (iteration 1/3)...
+   Overall Score: 9.0/10
+   Strengths: The story aligns well with the user's request for a mystery in an enchanted forest with a clever fox and his friends., The characters are well-developed and relatable, each contributing to the resolution of the mystery.
+   ✅ Story meets quality standards!
+
+================================================================================
+RESULT:
+  Score: 9.0/10
+  Pass: True
+  Length: 515 words
+================================================================================
+
+⏸️  Pausing 2 seconds...
+
+[Test 7/8]
+
+================================================================================
+TEST: Educational Theme
+================================================================================
+Request: A story teaching kids that making mistakes is okay.
+
+
+🎨 Planning your story...
+📖 Story Plan: Daily life story for age 5
+   Characters: Lily, Mr. Jenkins
+   Theme: Resilience and learning from mistakes
+   Moral: It's okay to make mistakes as long as we learn from them and try again
+
+✍️  Writing your story...
+
+🔍 Evaluating story quality (iteration 1/3)...
+   Overall Score: 10.0/10
+   Strengths: The story effectively conveys the message that making mistakes is part of learning and growth, Characters are relatable and well-developed, especially Lily and Mr. Jenkins
+   ✅ Story meets quality standards!
+
+================================================================================
+RESULT:
+  Score: 10.0/10
+  Pass: True
+  Length: 466 words
+================================================================================
+
+⏸️  Pausing 2 seconds...
+
+[Test 8/8]
+
+================================================================================
+TEST: Short Request
+================================================================================
+Request: Dinosaur friends.
+
+
+🎨 Planning your story...
+📖 Story Plan: Adventure story for age 7
+   Characters: Dylan the Diplodocus, Terry the Triceratops, Rex the T-Rex
+   Theme: Friendship and exploration
+   Moral: Working together and respecting the past can strengthen friendships.
+
+✍️  Writing your story...
+
+🔍 Evaluating story quality (iteration 1/3)...
+   Overall Score: 10.0/10
+   Strengths: Engaging storyline that promotes teamwork and friendship, Clear character development and relatable interactions
+   ✅ Story meets quality standards!
+
+================================================================================
+RESULT:
+  Score: 10.0/10
+  Pass: True
+  Length: 438 words
+================================================================================
+
+
+================================================================================
+TEST SUMMARY
+================================================================================
+✅ PASS: Classic Animal Story
+✅ PASS: Overcoming Fear
+✅ PASS: Friendship Theme
+✅ PASS: Young Age Target
+✅ PASS: Older Age Target
+✅ PASS: Problem Solving
+✅ PASS: Educational Theme
+✅ PASS: Short Request
+
+================================================================================
+Results: 8/8 tests passed (100%)
+================================================================================
